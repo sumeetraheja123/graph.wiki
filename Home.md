@@ -11,3 +11,6 @@ Data Type supported are XML datatype
 Convert LPG to RDF
 ![image](https://user-images.githubusercontent.com/118174862/204342174-04b60483-b7cf-4649-96b1-c284fce3b6ee.png)
  
+Difference between LPG and RDF
+<img width="861" alt="image" src="https://user-images.githubusercontent.com/118174862/204496619-4f94d58b-ed07-47e4-9f1a-4c22aab2a8f8.png">
+
