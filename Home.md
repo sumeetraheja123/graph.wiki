@@ -16,3 +16,19 @@ Difference between LPG and RDF
 
 <img width="838" alt="image" src="https://user-images.githubusercontent.com/118174862/204557886-768e7024-050f-45d3-907b-db338271413f.png">
 
+<img width="851" alt="image" src="https://user-images.githubusercontent.com/118174862/204558444-adf7f7ad-81d4-4f28-8cda-fd2f574d6470.png">
+
+<img width="802" alt="image" src="https://user-images.githubusercontent.com/118174862/204563679-312c2e26-d799-46c4-aa0b-dfeb454ef9f7.png">
+
+
+## Modelling
+<img width="855" alt="image" src="https://user-images.githubusercontent.com/118174862/204560355-e4753bce-ac7c-42ae-a120-0569585b0d52.png">
+
+## Storage
+LPG -- Traverse in query i.e chasing points on disk as they are connected while in RDF it looks index 
+<img width="856" alt="image" src="https://user-images.githubusercontent.com/118174862/204579271-cba1e6a4-437d-426e-95c9-30d70d599c99.png">
+
+## Inference is Not Possible
+<img width="851" alt="image" src="https://user-images.githubusercontent.com/118174862/204582414-1fe04831-cafb-43d2-833d-a00180a05333.png">
+
+select ?who where ?who livesin England -- Can't be inferenced we have to write full query Select ?x where ?x livesin ?city and ?city cityIn England  
