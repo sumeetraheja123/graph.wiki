@@ -33,3 +33,8 @@ LPG -- Traverse in query i.e chasing points on disk as they are connected while 
 
 select ?who where ?who livesin England -- Can't be inferenced we have to write full query Select ?x where ?x livesin ?city and ?city cityIn England  
 <img width="874" alt="image" src="https://user-images.githubusercontent.com/118174862/204588224-50e5e379-bda4-4d4e-bfe2-eb93cf044e2f.png">
+
+
+## Mapping
+in RDD each statement is a Edge 
+![image](https://user-images.githubusercontent.com/118174862/204862280-3866ab70-f448-4376-8649-9d9e6d9b88f7.png)
