@@ -32,3 +32,4 @@ LPG -- Traverse in query i.e chasing points on disk as they are connected while 
 <img width="851" alt="image" src="https://user-images.githubusercontent.com/118174862/204582414-1fe04831-cafb-43d2-833d-a00180a05333.png">
 
 select ?who where ?who livesin England -- Can't be inferenced we have to write full query Select ?x where ?x livesin ?city and ?city cityIn England  
+<img width="874" alt="image" src="https://user-images.githubusercontent.com/118174862/204588224-50e5e379-bda4-4d4e-bfe2-eb93cf044e2f.png">
